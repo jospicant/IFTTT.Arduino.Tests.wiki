@@ -4,4 +4,6 @@ Vamos siguiendo la guía de @programarfacilc [iftt-arduino-twitter](https://prog
 
 Añadimos el código de ejemplo completo en "Code" /IFTTT_Arduino_Test/WiFiMultiOled.ino
 
-Muchas Gracias a Luis del Valle de Programarfacil.com
+![NodeMCU 1.0+OLED](https://github.com/jospicant/IFTTT.Arduino.Tests/blob/master/IFTTT_Arduino_Twitter/Foto01.JPG)
+
+Muchas Gracias a ## Luis del Valle de ## Programarfacil.com
