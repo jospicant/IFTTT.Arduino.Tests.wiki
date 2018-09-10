@@ -8,5 +8,4 @@ Añadimos el código de ejemplo completo en "Code" /IFTTT_Arduino_Test/WiFiMulti
 
 Muchas Gracias a:
 
-`**Luis del Vale**
-de **_Programarfacil.com @programarfacilc_**`
+## -- Luis del Valle -- de "Programarfacil.com @programarfacilc"
