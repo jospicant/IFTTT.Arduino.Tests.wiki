@@ -6,4 +6,7 @@ Añadimos el código de ejemplo completo en "Code" /IFTTT_Arduino_Test/WiFiMulti
 
 ![NodeMCU 1.0+OLED](https://github.com/jospicant/IFTTT.Arduino.Tests/blob/master/IFTTT_Arduino_Twitter/Foto01.JPG)
 
-Muchas Gracias a ## Luis del Valle de ## Programarfacil.com
+Muchas Gracias a:
+
+`**Luis del Vale**
+de **_Programarfacil.com @programarfacilc_**`
